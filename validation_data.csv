@@ -1,4 +1,4 @@
-test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,1,1,PASS,Practice case T08; EDA Playground log shows matching output
-T02,Missing or empty input,X,X,PASS,Additional synthetic test: input_a=X; EDA Playground log reports Missing input: PASS
-T03,Constraint violation,X,X,PASS,Additional synthetic test: input_a=Z; EDA Playground log reports Constraint validation: PASS
+case_id,reset,enable,input_a,input_b,expected_output,actual_output,status
+T01,0,0,0,0,0,0,PASS
+T08,0,1,1,1,1,1,PASS
+T16,1,1,1,1,0,0,PASS
